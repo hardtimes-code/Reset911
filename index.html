@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reset911</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Reset911: Dispatcher Wellness Toolkit</h1>
+
+  <section>
+    <h2>🧘 Breathing Reset</h2>
+    <button id="breathingBtn">Start Breathing Exercise</button>
+  </section>
+
+  <section>
+    <h2>📓 Journal Prompt</h2>
+    <p id="prompt"></p>
+    <textarea id="entry" rows="5" placeholder="Write your thoughts here..."></textarea>
+    <button id="saveEntryBtn">Save Entry</button>
+  </section>
+
+  <section>
+    <h2>📊 Burnout Tracker</h2>
+    <input type="text" id="mood" placeholder="How are you feeling today?" />
+    <button id="trackMoodBtn">Track Mood</button>
+  </section>
+
+  <section>
+    <h2>📁 Dashboard</h2>
+    <label for="filterDate">Filter by Date:</label>
+    <input type="date" id="filterDate" />
+    <button id="loadDashboardBtn">Load Dashboard</button>
+    <div id="entries"></div>
+    <div id="moods"></div>
+  </section>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
+
+
